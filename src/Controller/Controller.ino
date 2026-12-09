@@ -80,8 +80,8 @@ ODriveUART odrive(myOdriveSerial);
 //const int REMOTE_VEL_LIMIT = 100; // for load testing
 //const int REMOTE_YAW_LIMIT = 100; // for load testing
 
-const int REMOTE_VEL_LIMIT = 50; // % remote controller speed limit compared to local drive (lower than 100)
-const int REMOTE_YAW_LIMIT = 75; // % remote controller yawd limit compared to local drive (lower than 100)
+const int REMOTE_VEL_LIMIT = 30; // % remote controller speed limit compared to local drive (lower than 100)
+const int REMOTE_YAW_LIMIT = 30; // % remote controller yawd limit compared to local drive (lower than 100)
 
 // Vehicle properties
 const float MAX_VEL = 2.22f;   // m/s (8 km/h)
