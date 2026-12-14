@@ -481,7 +481,7 @@ const uint8_t COLORS[NUM_COLORS][NUM_CHANNELS] = {
 
 uint8_t lightOutput[NUM_CHANNELS];
 
-const int lightPeriod = 100; // in cycles , not ms
+const int lightPeriod = 100; // in cycles (1 cycle=40ms) , not ms
 const int fadePeriod = lightPeriod / NUM_COLORS;
 
 // LIGHT_TASK_CYCLE_TIMEis 40ms
